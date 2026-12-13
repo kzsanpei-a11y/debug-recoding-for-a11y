@@ -11,3 +11,6 @@
 - Read-back confirmation before publish, send, delete, contract, or cancel.
 - Safety fixes go to both the free and latest versions.
 - Unverified items are never treated as absent or done.
+
+## Role (2026-12-14)
+This skill handles content creation. Information gathering is handled by MUSEbrowser-a11y-tudoijp. Content creation uses multi-persona checks and external skill linkage as standard.
